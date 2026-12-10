@@ -1,0 +1,35 @@
+{
+  "etudiants": [
+    {
+      "id": "2",
+      "nom": "Oumaima",
+      "note": 8
+    },
+    {
+      "id": "3",
+      "nom": "Chaymae",
+      "note": 17
+    },
+    {
+      "nom": "Test",
+      "note": 12,
+      "id": "bo9lw6vaFhU"
+    },
+    {
+      "nom": "Lina",
+      "note": 14,
+      "id": "DhLgq-aft9c"
+    },
+    {
+      "nom": "Omar",
+      "note": 5,
+      "id": "duQqr1pOEcs"
+    },
+    {
+      "nom": "MED",
+      "note": 0,
+      "id": "SLDbpc7lr6A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
